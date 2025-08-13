@@ -4,7 +4,7 @@
 
 
 
-  const String apiKey = 'eb5109240cc8ccb95193a69ab6c39004';
+  const String apiKey = 'Enter Your API Key';
 
   void main() => runApp(const WeatherApp());
 
